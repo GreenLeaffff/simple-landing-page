@@ -1,0 +1,79 @@
+@media (max-width: 380px) {
+    .newsletter__title {
+        max-width: 160px;
+    }
+}
+
+
+@media (min-width: 576px) {
+
+}
+@media (min-width: 768px) {
+    .nav__btn, .nav-menu {
+        display: none;
+    }
+    .menu {
+        display: flex;
+    }
+    .newsletter {
+        flex-direction: row;
+        align-items: center;
+    }
+    .newsletter__content {
+        flex-basis: 60%;
+        text-align: left;
+        padding-right: 30px;
+    }
+    .newsletter__banner {
+        flex-basis: 40%;
+    }
+    .header-content__title {
+        font-size: 80px;
+        line-height: 80px;
+
+    }
+    .header-content__caption {
+        font-size: 20px;
+
+    }
+}
+@media (min-width: 992px) {
+    .nav__links {
+        display: block;
+    }
+    .header-content__title {
+        font-size: 90px;
+        line-height: 80px;
+
+    }
+    .header-content__caption {
+        font-size: 20px;
+
+    }
+    .newsletter__content {
+        padding-right: 60px;
+    }
+
+}
+@media (min-width: 1200px) {
+    .newsletter {
+        justify-content: space-between;
+        height: 300px;
+    }
+    .newsletter__title {
+        margin: 0;
+    }
+    .newsletter__content {
+        flex-basis: auto;
+        width: 600px;
+    }
+    .newsletter__banner {
+        flex-basis: auto;
+        width: 420px;
+    }
+
+}
+@media (min-width: 1400px) {
+    padding: 30px 60px;
+
+}
